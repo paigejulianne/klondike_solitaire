@@ -42,3 +42,6 @@ app.*.map.json
 # Claude Code local runtime files (keep local, not shared)
 .claude/settings.local.json
 .claude/*.lock
+
+# Hosting files are kept in a private repo
+/infra/
